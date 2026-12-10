@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/pseudocheirus-peregrinus> a eco:MammalSpecimen ;
+    dct:title "Common Ringtail Possum" ;
+    dwc:scientificName "Pseudocheirus peregrinus" ;
+    dwc:vernacularName "Common ringtail possum" ;
+    dwc:order "Diprotodontia" ;
+    dwc:family "Pseudocheiridae" ;
+    eco:bodyPlan "possum" ;
+    eco:bodyLengthM "0.32"^^xsd:decimal ;
+    eco:tailLengthM "0.33"^^xsd:decimal ;
+    eco:spanM "0.16"^^xsd:decimal ;
+    eco:adultMassKg "0.9"^^xsd:decimal ;
+    eco:groundContact "paw_y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/pseudocheirus-peregrinus#socket_paw_plant> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/pseudocheirus-peregrinus#socket_snout_forage> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/pseudocheirus-peregrinus#socket_tail_or_patagium> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/pseudocheirus-peregrinus#socket_gaze> .
