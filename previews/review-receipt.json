@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 184448,
-    "path": "\\\\?\\C:\\github\\eco-intent\\pseudocheirus-peregrinus\\dist\\pseudocheirus-peregrinus.10d",
+    "path": "\\/?/<workspace>/eco-intent/pseudocheirus-peregrinus/dist/pseudocheirus-peregrinus.10d",
     "sha256": "7da9d488b92bf4dd94ee61bb2cd3b106cb20157f3367749605622ffa414f907d"
   },
   "textures": {

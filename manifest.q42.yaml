@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/pseudocheirus-peregrinus"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/pseudocheirus-peregrinus"
 "@type": "HypermediaAssetManifest"
 name: "pseudocheirus-peregrinus"
 slug: "pseudocheirus-peregrinus"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:a93c8e0750b6eaea0ad69fdc7e85a3021cc3bf62adbfba4b913618498d43ec09"
   pre_upgrade_sha256: "a93c8e0750b6eaea0ad69fdc7e85a3021cc3bf62adbfba4b913618498d43ec09"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0603, 0.0, -0.2523]
+  aabb_max_m: [0.0603, 0.2708, 0.2236]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"
