@@ -19,7 +19,7 @@
       0.1354150027036667,
       -0.014340005815029144
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 23,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 11620,
     "vertex_count": 5888,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 184448,
-    "path": "\\/?/<workspace>/eco-intent/pseudocheirus-peregrinus/dist/pseudocheirus-peregrinus.10d",
-    "sha256": "7da9d488b92bf4dd94ee61bb2cd3b106cb20157f3367749605622ffa414f907d"
+    "bytes": 1766720,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\pseudocheirus-peregrinus\\subd\\export\\pseudocheirus-peregrinus-pbr.10d",
+    "sha256": "40bb1c71fa46ac16c29ab44151ff275e467c59e7356ed705f0d81fb83f303d63"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 138647,
+      "bytes": 4799012,
       "camera_distance_applied": 0.7912257313728333,
       "camera_distance_requested": 0.7912257313728333,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "155cd2c4e885cb6bef8a26d69df4bd8a825cfdc9e49044167cba98ac74ae974e",
+      "sha256": "7f805a7399fa59f37d84f362a60e098f46ecf58fed5938d3626e5a440323ef08",
       "width": 2048
     },
     {
-      "bytes": 165960,
+      "bytes": 4791675,
       "camera_distance_applied": 0.7912257313728333,
       "camera_distance_requested": 0.7912257313728333,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "85631fd52f3815905dde1499fdfaa0a35956f8c9bc1d73714413e00e9de012fd",
+      "sha256": "1b07ccf345494906e6b6b616ba80cf7cd0b27e3cdb00ada9c04c1cdf2cce8a3a",
       "width": 2048
     },
     {
-      "bytes": 122417,
+      "bytes": 4755657,
       "camera_distance_applied": 0.7912257313728333,
       "camera_distance_requested": 0.7912257313728333,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "6b2b2f571bb6a339d6f57ac8f065945a493e7c5065321a87dcd42d3122529e1d",
+      "sha256": "c7d2cb8b050da8cdae89f0b5af3abeb7f002c4b78d4ed1bcf1f68e2d0a64f7b5",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-22",
-  "slug": "pseudocheirus-peregrinus",
-  "inspected_by_generator": false
+  ]
 }
