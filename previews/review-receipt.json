@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1438912,
-    "path": "\\\\?\\C:\\github\\eco-intent\\pseudocheirus-peregrinus\\dist\\pseudocheirus-peregrinus-pbr.10d",
+    "path": "pseudocheirus-peregrinus/dist/pseudocheirus-peregrinus-pbr.10d",
     "sha256": "485e007be400b5eea5a43bbf360b39db5502d4d9b9040294c2015f76d74caa78"
   },
   "textures": {
     "asset_key": "outputs/pseudocheirus-peregrinus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\pseudocheirus-peregrinus\\dist\\pseudocheirus-peregrinus.hmc",
+    "hmc_path": "pseudocheirus-peregrinus/dist/pseudocheirus-peregrinus.hmc",
     "hmc_sha256": "fec2148fa6a64e9d187e8cf48564c9d4ff754bea17f2da989f78196ddea84737",
     "requested": 2,
     "resident": 2
